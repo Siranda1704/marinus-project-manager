@@ -81,7 +81,31 @@ npm install
 npm run dev
 ```
 
-Open **http://localhost:5173**. The page should say **Backend: connected**.
+Open **http://localhost:5173** and sign in. With `seed_demo` you can use any of these
+(password `demo-pass-123`):
+
+| Account | Sees |
+|---|---|
+| `owner@demo.local`, `estimator@demo.local` | Projects → intake → estimate → send proposal; all work orders, crew, schedule, money |
+| `employee1@demo.local` (Spanish) | Only their assigned jobs, no prices |
+| `sub@demo.local` | Only their assigned jobs, with their own budget and hours |
+
+The whole workflow in the browser: **New intake** → *Submit for estimate* → *Open estimate* →
+*Send to customer* (copy the link) → open the link in a private window and sign → the work order
+appears under **Work orders** → schedule it, pick the crew, make the customer link.
+
+Screens and their routes:
+
+| Route | Screen | Who |
+|---|---|---|
+| `/login` | Sign in | everyone |
+| `/projects`, `/projects/new`, `/projects/:id` | Project list, intake form | owner, estimator |
+| `/projects/:id/estimate` | Estimate and proposals | owner, estimator |
+| `/work-orders`, `/work-orders/:id` | Work orders | signed-in users (crew see only their jobs) |
+| `/p/:token` | Customer proposal + signature | public private link |
+| `/w/:token` | Customer job status | public private link |
+
+All text lives in `frontend/src/locales/en.json` and `es.json` (same keys in both).
 
 ## Everyday commands
 

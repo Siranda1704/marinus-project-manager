@@ -23,6 +23,11 @@ function getCookie(name) {
   return match ? decodeURIComponent(match.split('=')[1]) : null
 }
 
+// Full URL for a backend path, e.g. a photo's `url` ("/api/photos/3/file") in <img src>.
+export function apiUrl(path) {
+  return `${API_BASE}${path}`
+}
+
 let csrfReady = null
 
 // Call once when the app starts (and before login) so the csrftoken cookie exists.
@@ -72,6 +77,7 @@ export const users = {
 export const customers = {
   search: (search = '') => apiFetch(`/customers?search=${encodeURIComponent(search)}`),
   create: (customer) => apiFetch('/customers', { method: 'POST', body: customer }),
+  update: (id, customer) => apiFetch(`/customers/${id}`, { method: 'PUT', body: customer }),
 }
 
 export const projects = {
