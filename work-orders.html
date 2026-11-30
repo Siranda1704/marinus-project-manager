@@ -8,65 +8,41 @@
     <link href="./dist/output.css" rel="stylesheet">
 </head>
 
-<body class="bg-slate-100 text-slate-800">
+<body class="bg-white text-ink">
 
-<div class="flex min-h-screen">
-
-    <!-- SIDEBAR -->
-    <aside class="w-64 bg-slate-900 text-white">
-        <div class="border-b border-slate-700 px-6 py-6">
-            <h1 class="text-xl font-bold">🎨 Marinus Painting</h1>
-            <p class="mt-1 text-sm text-slate-400">Project Manager</p>
-        </div>
-
-        <nav class="space-y-2 px-4 py-6">
-            <a href="index.html"
-               class="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-800">
-                Dashboard
-            </a>
-
-            <a href="projects.html"
-               class="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-800">
-                Projects
-            </a>
-
-            <a href="estimate.html"
-               class="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-800">
-                Estimates
-            </a>
-
-            <a href="work-orders.html"
-               class="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-800">
-                Work Orders
-            </a>
-
-            <a href="#"
-               class="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-800">
-                Customers
-            </a>
-        </nav>
-    </aside>
+<div class="flex min-h-screen flex-col bg-white">
+<!-- Shared header: same as the React app (logo, page name, menu) -->
+<header class="sticky top-0 z-10 border-b border-ink bg-white">
+  <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-3 sm:px-8">
+    <a href="index.html" class="focus-ring text-ink" aria-label="Marinus dashboard"><span class="inline-flex items-center gap-3"><svg class="h-6 w-6 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><g transform="rotate(45 12 12)"><rect x="3.50" y="3.50" width="2.25" height="8.15" rx="1.12"/><rect x="6.45" y="3.50" width="2.25" height="8.15" rx="1.12"/><rect x="9.40" y="3.50" width="2.25" height="8.15" rx="1.12"/><rect x="12.35" y="3.50" width="8.15" height="2.25" rx="1.12"/><rect x="12.35" y="6.45" width="8.15" height="2.25" rx="1.12"/><rect x="12.35" y="9.40" width="8.15" height="2.25" rx="1.12"/><rect x="3.50" y="12.35" width="8.15" height="2.25" rx="1.12"/><rect x="3.50" y="15.30" width="8.15" height="2.25" rx="1.12"/><rect x="3.50" y="18.25" width="8.15" height="2.25" rx="1.12"/><rect x="12.35" y="12.35" width="2.25" height="8.15" rx="1.12"/><rect x="15.30" y="12.35" width="2.25" height="8.15" rx="1.12"/><rect x="18.25" y="12.35" width="2.25" height="8.15" rx="1.12"/></g></svg><span class="text-base font-bold tracking-heading uppercase">Marinus</span></span></a>
+    <span class="text-xs tracking-label uppercase text-muted">Work orders</span>
+  </div>
+  <nav aria-label="Main" class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 px-5 pb-2 sm:px-8">
+      <a href="index.html" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 text-muted hover:text-ink">Dashboard</a>
+      <a href="projects.html" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 text-muted hover:text-ink">Projects</a>
+      <a href="estimate.html" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 text-muted hover:text-ink">Estimates</a>
+      <a href="work-orders.html" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 underline" aria-current="page">Work Orders</a>
+      <a href="#" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 text-muted hover:text-ink">Customers</a>
+      <span class="ml-auto flex items-center gap-1">
+        <button class="focus-ring min-h-11 px-2 text-xs tracking-label uppercase underline underline-offset-8">EN</button>
+        <button class="focus-ring min-h-11 px-2 text-xs tracking-label uppercase text-muted hover:text-ink">ES</button>
+      </span>
+      <span class="flex h-8 w-8 items-center justify-center bg-ink text-xs font-bold text-white" title="Signed in">MI</span>
+  </nav>
+</header>
 
     <!-- MAIN CONTENT -->
-    <main class="min-w-0 flex-1">
+    <main class="mx-auto w-full max-w-5xl min-w-0 flex-1">
 
         <!-- HEADER -->
-        <header class="flex items-center justify-between border-b border-slate-200 bg-white px-8 py-4">
+        <div class="px-8 pt-8">
             <div>
-                <h2 class="text-2xl font-bold text-slate-800">Work Orders</h2>
-                <p class="mt-1 text-sm text-slate-500">
+                <h1 class="text-4xl font-light tracking-tight text-ink sm:text-5xl">Work Orders</h1>
+                <p class="mt-1 text-sm text-muted">
                     Manage assigned painting jobs and crew instructions
                 </p>
             </div>
-
-            <div class="flex items-center gap-4">
-                <button class="text-sm font-medium text-slate-600">EN</button>
-                <button class="text-sm font-medium text-slate-400">ES</button>
-                <div class="flex h-10 w-10 items-center justify-center rounded-full bg-emerald-700 font-bold text-white">
-                    MI
-                </div>
-            </div>
-        </header>
+        </div>
 
         <!-- PAGE CONTENT -->
         <div class="space-y-6 p-8">
@@ -74,19 +50,19 @@
             <!-- SUMMARY CARDS -->
             <section class="grid gap-5 md:grid-cols-3">
 
-                <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-                    <p class="text-sm text-slate-500">Total Work Orders</p>
-                    <p class="mt-2 text-3xl font-bold">8</p>
+                <div class="border-t border-ink pt-6">
+                    <p class="text-xs tracking-label uppercase text-muted">Total Work Orders</p>
+                    <p class="mt-2 text-3xl font-light tracking-tight tabular-nums">8</p>
                 </div>
 
-                <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-                    <p class="text-sm text-slate-500">Assigned</p>
-                    <p class="mt-2 text-3xl font-bold text-blue-600">5</p>
+                <div class="border-t border-ink pt-6">
+                    <p class="text-xs tracking-label uppercase text-muted">Assigned</p>
+                    <p class="mt-2 text-3xl text-ink font-light tracking-tight tabular-nums">5</p>
                 </div>
 
-                <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-                    <p class="text-sm text-slate-500">Completed</p>
-                    <p class="mt-2 text-3xl font-bold text-emerald-700">3</p>
+                <div class="border-t border-ink pt-6">
+                    <p class="text-xs tracking-label uppercase text-muted">Completed</p>
+                    <p class="mt-2 text-3xl text-ink font-light tracking-tight tabular-nums">3</p>
                 </div>
 
             </section>
@@ -95,69 +71,69 @@
             <section class="space-y-4">
 
                 <div>
-                    <h3 class="text-xl font-bold">All Work Orders</h3>
-                    <p class="mt-1 text-sm text-slate-500">
+                    <h3 class="text-xl font-light">All Work Orders</h3>
+                    <p class="mt-1 text-sm text-muted">
                         Select a work order to view job details, photos, and instructions.
                     </p>
                 </div>
 
                 <!-- WORK ORDER 1 -->
-                <details open class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+                <details open class="overflow-hidden border-t border-ink">
 
-                    <summary class="flex cursor-pointer flex-wrap items-center justify-between gap-4 p-6 hover:bg-slate-50">
+                    <summary class="flex cursor-pointer flex-wrap items-center justify-between gap-4 p-6 hover:bg-surface">
                         <div>
-                            <p class="text-sm font-semibold text-emerald-700">WO-2087</p>
-                            <h4 class="mt-1 text-lg font-bold">Smith Residence</h4>
-                            <p class="mt-1 text-sm text-slate-500">
+                            <p class="text-sm font-bold text-ink">WO-2087</p>
+                            <h4 class="mt-1 text-lg font-light">Smith Residence</h4>
+                            <p class="mt-1 text-sm text-muted">
                                 123 Maple Ave · Springfield, CA
                             </p>
                         </div>
 
                         <div class="flex flex-wrap items-center gap-4">
-                            <span class="rounded-full bg-blue-100 px-3 py-1 text-sm font-semibold text-blue-700">
+                            <span class="inline-block whitespace-nowrap border border-line-strong px-2 py-1 text-xs tracking-label uppercase text-ink">
                                 Assigned
                             </span>
-                            <span class="text-sm text-slate-500">Nov 10–12, 2026</span>
-                            <span class="text-slate-400">▼</span>
+                            <span class="text-sm text-muted">Nov 10–12, 2026</span>
+                            <span class="text-muted">▼</span>
                         </div>
                     </summary>
 
-                    <div class="border-t border-slate-200 p-6">
+                    <div class="border-t border-line p-6">
 
                         <!-- JOB DETAILS -->
                         <div class="grid gap-6 md:grid-cols-2">
 
                             <div>
-                                <h5 class="font-bold text-slate-800">Job Details</h5>
+                                <h5 class="font-bold text-ink">Job Details</h5>
 
                                 <dl class="mt-4 space-y-3 text-sm">
                                     <div>
-                                        <dt class="text-slate-500">Work Order ID</dt>
-                                        <dd class="font-semibold">WO-2087</dd>
+                                        <dt class="text-muted">Work Order ID</dt>
+                                        <dd class="font-bold">WO-2087</dd>
                                     </div>
 
                                     <div>
-                                        <dt class="text-slate-500">Project Type</dt>
-                                        <dd class="font-semibold">Interior & Exterior Painting</dd>
+                                        <dt class="text-muted">Project Type</dt>
+                                        <dd class="font-bold">Interior & Exterior Painting</dd>
                                     </div>
 
                                     <div>
-                                        <dt class="text-slate-500">Assigned Employee</dt>
-                                        <dd class="font-semibold">You</dd>
+                                        <dt class="text-muted">Assigned Employee</dt>
+                                        <dd class="font-bold">You</dd>
                                     </div>
 
                                     <div>
-                                        <dt class="text-slate-500">Scheduled Dates</dt>
-                                        <dd class="font-semibold">November 10–12, 2026</dd>
+                                        <dt class="text-muted">Scheduled Dates</dt>
+                                        <dd class="font-bold">November 10–12, 2026</dd>
                                     </div>
                                 </dl>
                             </div>
 
                             <!-- WORK INSTRUCTIONS -->
-                            <div class="rounded-lg bg-slate-50 p-5">
-                                <h5 class="font-bold text-slate-800">Work Instructions</h5>
+                            <div class="border-l-4 border-ink py-2 pl-5">
+                                <h5 class="font-bold text-ink">Work Instructions</h5>
 
-                                <ol class="mt-4 list-inside list-decimal space-y-3 text-sm text-slate-600">
+                                <ol class="mt-4 list-inside list-decimal space-y-3 text-sm text-muted">
                                     <li>Prepare surfaces by cleaning, patching, and sanding as needed.</li>
                                     <li>Apply two coats of approved paint. Refer to the proposal for colors and sheen.</li>
                                     <li>Keep the work area clean and protected throughout the job.</li>
@@ -168,8 +144,8 @@
 
                         <!-- JOB PHOTOS -->
                         <div class="mt-8">
-                            <h5 class="font-bold text-slate-800">Job Photos</h5>
-                            <p class="mt-1 text-sm text-slate-500">
+                            <h5 class="font-bold text-ink">Job Photos</h5>
+                            <p class="mt-1 text-sm text-muted">
                                 Reference photos for this painting project.
                             </p>
 
@@ -179,7 +155,7 @@
                                     <img
                                             src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600"
                                             alt="Living room interior reference"
-                                            class="h-48 w-full rounded-lg object-cover">
+                                            class="h-48 w-full object-cover">
                                     <p class="mt-2 text-sm font-medium">Living Room</p>
                                 </div>
 
@@ -187,7 +163,7 @@
                                     <img
                                             src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600"
                                             alt="Interior painting reference"
-                                            class="h-48 w-full rounded-lg object-cover">
+                                            class="h-48 w-full object-cover">
                                     <p class="mt-2 text-sm font-medium">Interior Reference</p>
                                 </div>
 
@@ -195,7 +171,7 @@
                                     <img
                                             src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600"
                                             alt="Exterior house reference"
-                                            class="h-48 w-full rounded-lg object-cover">
+                                            class="h-48 w-full object-cover">
                                     <p class="mt-2 text-sm font-medium">Exterior Reference</p>
                                 </div>
 
@@ -206,54 +182,54 @@
                 </details>
 
                 <!-- WORK ORDER 2 -->
-                <details class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+                <details class="overflow-hidden border-t border-ink">
 
-                    <summary class="flex cursor-pointer flex-wrap items-center justify-between gap-4 p-6 hover:bg-slate-50">
+                    <summary class="flex cursor-pointer flex-wrap items-center justify-between gap-4 p-6 hover:bg-surface">
                         <div>
-                            <p class="text-sm font-semibold text-emerald-700">WO-2088</p>
-                            <h4 class="mt-1 text-lg font-bold">Johnson Residence</h4>
-                            <p class="mt-1 text-sm text-slate-500">
+                            <p class="text-sm font-bold text-ink">WO-2088</p>
+                            <h4 class="mt-1 text-lg font-light">Johnson Residence</h4>
+                            <p class="mt-1 text-sm text-muted">
                                 Salt Lake City, Utah
                             </p>
                         </div>
 
                         <div class="flex flex-wrap items-center gap-4">
-                            <span class="rounded-full bg-amber-100 px-3 py-1 text-sm font-semibold text-amber-700">
+                            <span class="inline-block whitespace-nowrap border border-line-strong px-2 py-1 text-xs tracking-label uppercase text-ink">
                                 Pending
                             </span>
-                            <span class="text-sm text-slate-500">Schedule Pending</span>
-                            <span class="text-slate-400">▼</span>
+                            <span class="text-sm text-muted">Schedule Pending</span>
+                            <span class="text-muted">▼</span>
                         </div>
                     </summary>
 
-                    <div class="border-t border-slate-200 p-6">
+                    <div class="border-t border-line p-6">
                         <div class="grid gap-6 md:grid-cols-2">
 
                             <div>
                                 <h5 class="font-bold">Job Details</h5>
                                 <dl class="mt-4 space-y-3 text-sm">
                                     <div>
-                                        <dt class="text-slate-500">Work Order ID</dt>
-                                        <dd class="font-semibold">WO-2088</dd>
+                                        <dt class="text-muted">Work Order ID</dt>
+                                        <dd class="font-bold">WO-2088</dd>
                                     </div>
                                     <div>
-                                        <dt class="text-slate-500">Project Type</dt>
-                                        <dd class="font-semibold">Interior Painting</dd>
+                                        <dt class="text-muted">Project Type</dt>
+                                        <dd class="font-bold">Interior Painting</dd>
                                     </div>
                                     <div>
-                                        <dt class="text-slate-500">Assigned Employee</dt>
-                                        <dd class="font-semibold">Not yet assigned</dd>
+                                        <dt class="text-muted">Assigned Employee</dt>
+                                        <dd class="font-bold">Not yet assigned</dd>
                                     </div>
                                     <div>
-                                        <dt class="text-slate-500">Scheduled Dates</dt>
-                                        <dd class="font-semibold">Pending confirmation</dd>
+                                        <dt class="text-muted">Scheduled Dates</dt>
+                                        <dd class="font-bold">Pending confirmation</dd>
                                     </div>
                                 </dl>
                             </div>
 
-                            <div class="rounded-lg bg-slate-50 p-5">
+                            <div class="border-l-4 border-ink py-2 pl-5">
                                 <h5 class="font-bold">Work Instructions</h5>
-                                <p class="mt-4 text-sm text-slate-600">
+                                <p class="mt-4 text-sm text-muted">
                                     This work order is waiting for scheduling and employee assignment.
                                     Instructions will be provided before the job begins.
                                 </p>
@@ -264,54 +240,54 @@
                 </details>
 
                 <!-- WORK ORDER 3 -->
-                <details class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+                <details class="overflow-hidden border-t border-ink">
 
-                    <summary class="flex cursor-pointer flex-wrap items-center justify-between gap-4 p-6 hover:bg-slate-50">
+                    <summary class="flex cursor-pointer flex-wrap items-center justify-between gap-4 p-6 hover:bg-surface">
                         <div>
-                            <p class="text-sm font-semibold text-emerald-700">WO-2089</p>
-                            <h4 class="mt-1 text-lg font-bold">Anderson Kitchen</h4>
-                            <p class="mt-1 text-sm text-slate-500">
+                            <p class="text-sm font-bold text-ink">WO-2089</p>
+                            <h4 class="mt-1 text-lg font-light">Anderson Kitchen</h4>
+                            <p class="mt-1 text-sm text-muted">
                                 Sandy, Utah
                             </p>
                         </div>
 
                         <div class="flex flex-wrap items-center gap-4">
-                            <span class="rounded-full bg-emerald-100 px-3 py-1 text-sm font-semibold text-emerald-700">
+                            <span class="inline-block whitespace-nowrap border border-line-strong px-2 py-1 text-xs tracking-label uppercase text-ink">
                                 Completed
                             </span>
-                            <span class="text-sm text-slate-500">Nov 15, 2026</span>
-                            <span class="text-slate-400">▼</span>
+                            <span class="text-sm text-muted">Nov 15, 2026</span>
+                            <span class="text-muted">▼</span>
                         </div>
                     </summary>
 
-                    <div class="border-t border-slate-200 p-6">
+                    <div class="border-t border-line p-6">
                         <div class="grid gap-6 md:grid-cols-2">
 
                             <div>
                                 <h5 class="font-bold">Job Details</h5>
                                 <dl class="mt-4 space-y-3 text-sm">
                                     <div>
-                                        <dt class="text-slate-500">Work Order ID</dt>
-                                        <dd class="font-semibold">WO-2089</dd>
+                                        <dt class="text-muted">Work Order ID</dt>
+                                        <dd class="font-bold">WO-2089</dd>
                                     </div>
                                     <div>
-                                        <dt class="text-slate-500">Project Type</dt>
-                                        <dd class="font-semibold">Interior Painting</dd>
+                                        <dt class="text-muted">Project Type</dt>
+                                        <dd class="font-bold">Interior Painting</dd>
                                     </div>
                                     <div>
-                                        <dt class="text-slate-500">Status</dt>
-                                        <dd class="font-semibold text-emerald-700">Completed</dd>
+                                        <dt class="text-muted">Status</dt>
+                                        <dd class="font-bold text-ink">Completed</dd>
                                     </div>
                                     <div>
-                                        <dt class="text-slate-500">Completion Date</dt>
-                                        <dd class="font-semibold">November 15, 2026</dd>
+                                        <dt class="text-muted">Completion Date</dt>
+                                        <dd class="font-bold">November 15, 2026</dd>
                                     </div>
                                 </dl>
                             </div>
 
-                            <div class="rounded-lg bg-emerald-50 p-5">
-                                <h5 class="font-bold text-emerald-800">Completion Notes</h5>
-                                <p class="mt-4 text-sm text-emerald-700">
+                            <div class="border-l-4 border-ink py-2 pl-5">
+                                <h5 class="font-bold text-ink">Completion Notes</h5>
+                                <p class="mt-4 text-sm text-ink">
                                     Painting work completed. Final cleanup and inspection finished.
                                 </p>
                             </div>

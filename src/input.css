@@ -1,1 +1,31 @@
 @import "tailwindcss" source("../");
+
+/* Fernanda's design tokens (same as frontend/src/index.css, PR #8).
+   Use these (e.g. text-ink, border-line, bg-surface) instead of raw colors. */
+@theme {
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --color-brand: #164b3c;
+  --color-brand-dark: #0f3529;
+  --color-brand-light: #e6f0ec;
+  --color-ink: #203040;
+  --color-surface: #f4f6f8;
+  --color-line: #dce3e8;
+  --color-warning: #b45309;
+  --color-danger: #b91c1c;
+  --color-muted: #5b6573; /* secondary text: 5.9:1 on white */
+  --color-line-strong: #868f9c; /* input underlines: 3.3:1 on white */
+  --tracking-label: 0.2em;
+  --tracking-heading: 0.25em;
+}
+
+/* Visible keyboard focus (instead of hiding the outline). */
+@utility focus-ring {
+  &:focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 4px;
+  }
+}
+
+body {
+  @apply bg-white text-ink antialiased;
+}

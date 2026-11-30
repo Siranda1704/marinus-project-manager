@@ -17,98 +17,39 @@
 </head>
 <body>
 <!-- Main application layout -->
-<div class="flex min-h-screen bg-slate-100">
-
-  <!-- Sidebar -->
-  <aside class="w-64 bg-slate-900 text-white flex flex-col">
-
-    <!-- Company logo -->
-    <div class="px-6 py-6 border-b border-slate-700">
-      <h2 class="text-xl font-bold">
-        🎨 Marinus Painting
-      </h2>
-      <p class="text-sm text-slate-400 mt-1">
-        Project Manager
-      </p>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="flex-1 px-4 py-6 space-y-2">
-
-      <a href="#" class="block rounded-lg bg-slate-800 px-4 py-3 font-medium">
-        Dashboard
-      </a>
-
-      <a href="projects.html" class="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-800 hover:text-white">
-        Projects
-      </a>
-
-      <a href="estimate.html" class="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-800 hover:text-white">
-        Estimates
-      </a>
-
-      <a href="work-orders.html" class="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-800 hover:text-white">
-        Work Orders
-      </a>
-
-      <a href="#" class="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-800 hover:text-white">
-        Customers
-      </a>
-
-    </nav>
-
-    <!-- Sidebar footer -->
-    <div class="border-t border-slate-700 p-4 text-sm text-slate-400">
-      Marinus Painting © 2026
-    </div>
-
-  </aside>
-
+<div class="flex min-h-screen flex-col bg-white">
+<!-- Shared header: same as the React app (logo, page name, menu) -->
+<header class="sticky top-0 z-10 border-b border-ink bg-white">
+  <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-3 sm:px-8">
+    <a href="index.html" class="focus-ring text-ink" aria-label="Marinus dashboard"><span class="inline-flex items-center gap-3"><svg class="h-6 w-6 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><g transform="rotate(45 12 12)"><rect x="3.50" y="3.50" width="2.25" height="8.15" rx="1.12"/><rect x="6.45" y="3.50" width="2.25" height="8.15" rx="1.12"/><rect x="9.40" y="3.50" width="2.25" height="8.15" rx="1.12"/><rect x="12.35" y="3.50" width="8.15" height="2.25" rx="1.12"/><rect x="12.35" y="6.45" width="8.15" height="2.25" rx="1.12"/><rect x="12.35" y="9.40" width="8.15" height="2.25" rx="1.12"/><rect x="3.50" y="12.35" width="8.15" height="2.25" rx="1.12"/><rect x="3.50" y="15.30" width="8.15" height="2.25" rx="1.12"/><rect x="3.50" y="18.25" width="8.15" height="2.25" rx="1.12"/><rect x="12.35" y="12.35" width="2.25" height="8.15" rx="1.12"/><rect x="15.30" y="12.35" width="2.25" height="8.15" rx="1.12"/><rect x="18.25" y="12.35" width="2.25" height="8.15" rx="1.12"/></g></svg><span class="text-base font-bold tracking-heading uppercase">Marinus</span></span></a>
+    <span class="text-xs tracking-label uppercase text-muted">Dashboard</span>
+  </div>
+  <nav aria-label="Main" class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 px-5 pb-2 sm:px-8">
+      <a href="index.html" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 underline" aria-current="page">Dashboard</a>
+      <a href="projects.html" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 text-muted hover:text-ink">Projects</a>
+      <a href="estimate.html" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 text-muted hover:text-ink">Estimates</a>
+      <a href="work-orders.html" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 text-muted hover:text-ink">Work Orders</a>
+      <a href="#" class="focus-ring inline-flex min-h-11 items-center text-xs tracking-label uppercase underline-offset-8 text-muted hover:text-ink">Customers</a>
+      <span class="ml-auto flex items-center gap-1">
+        <button class="focus-ring min-h-11 px-2 text-xs tracking-label uppercase underline underline-offset-8">EN</button>
+        <button class="focus-ring min-h-11 px-2 text-xs tracking-label uppercase text-muted hover:text-ink">ES</button>
+      </span>
+      <span class="flex h-8 w-8 items-center justify-center bg-ink text-xs font-bold text-white" title="Signed in">MI</span>
+  </nav>
+</header>
 
   <!-- Main content -->
-  <main class="flex-1">
-
-    <!-- Top bar -->
-    <header class="flex items-center justify-between border-b border-slate-200 bg-white px-8 py-4">
-
-      <div>
-        <p class="text-sm text-slate-500">Welcome back</p>
-        <h1 class="text-xl font-bold text-slate-800">
-          Dashboard
-        </h1>
-      </div>
-
-      <div class="flex items-center gap-4">
-
-        <!-- Language selector -->
-        <div class="flex rounded-lg border border-slate-200 bg-slate-50 p-1 text-sm">
-          <button class="rounded-md bg-white px-3 py-1 font-medium shadow-sm">
-            EN
-          </button>
-          <button class="px-3 py-1 text-slate-500">
-            ES
-          </button>
-        </div>
-
-        <!-- User profile -->
-        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-emerald-700 font-bold text-white">
-          MI
-        </div>
-
-      </div>
-
-    </header>
-
+  <main class="mx-auto w-full max-w-5xl min-w-0 flex-1">
 
     <!-- Dashboard content -->
     <section class="p-8">
 
       <!-- Introduction -->
       <div class="mb-8">
-        <h2 class="text-2xl font-bold text-slate-800">
+        <h1 class="text-4xl font-light tracking-tight text-ink sm:text-5xl">
           Project Overview
-        </h2>
-        <p class="mt-1 text-slate-500">
+        </h1>
+        <p class="mt-1 text-muted">
           Manage your painting projects, estimates, and work orders in one place.
         </p>
       </div>
@@ -118,40 +59,40 @@
       <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
 
         <!-- Projects card -->
-        <div class="rounded-xl bg-white p-6 shadow-sm border border-slate-200">
-          <p class="text-sm font-medium text-slate-500">
+        <div class="border-t border-ink pt-6">
+          <p class="text-xs tracking-label uppercase text-muted">
             Active Projects
           </p>
-          <p class="mt-3 text-3xl font-bold text-slate-800">
+          <p class="mt-3 text-3xl text-ink font-light tracking-tight tabular-nums">
             12
           </p>
-          <p class="mt-2 text-sm text-emerald-600">
+          <p class="mt-2 text-sm text-ink">
             Projects currently in progress
           </p>
         </div>
 
         <!-- Estimates card -->
-        <div class="rounded-xl bg-white p-6 shadow-sm border border-slate-200">
-          <p class="text-sm font-medium text-slate-500">
+        <div class="border-t border-ink pt-6">
+          <p class="text-xs tracking-label uppercase text-muted">
             Pending Estimates
           </p>
-          <p class="mt-3 text-3xl font-bold text-slate-800">
+          <p class="mt-3 text-3xl text-ink font-light tracking-tight tabular-nums">
             5
           </p>
-          <p class="mt-2 text-sm text-amber-600">
+          <p class="mt-2 text-sm text-warning">
             Waiting for customer review
           </p>
         </div>
 
         <!-- Work orders card -->
-        <div class="rounded-xl bg-white p-6 shadow-sm border border-slate-200">
-          <p class="text-sm font-medium text-slate-500">
+        <div class="border-t border-ink pt-6">
+          <p class="text-xs tracking-label uppercase text-muted">
             Work Orders
           </p>
-          <p class="mt-3 text-3xl font-bold text-slate-800">
+          <p class="mt-3 text-3xl text-ink font-light tracking-tight tabular-nums">
             8
           </p>
-          <p class="mt-2 text-sm text-blue-600">
+          <p class="mt-2 text-sm text-ink">
             Jobs assigned to crews
           </p>
         </div>
@@ -160,37 +101,37 @@
 
 
       <!-- Recent projects section -->
-      <div class="mt-8 rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+      <div class="mt-8 border-t border-ink pt-6">
 
         <div class="flex items-center justify-between">
           <div>
-            <h3 class="text-lg font-bold text-slate-800">
+            <h3 class="font-bold text-ink text-xs tracking-heading uppercase">
               Recent Projects
             </h3>
-            <p class="text-sm text-slate-500">
+            <p class="text-sm text-muted">
               A quick look at your latest projects.
             </p>
           </div>
 
           <button id="open-intake"
-                  class="rounded-lg bg-emerald-700 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-800">
+                  class="focus-ring inline-flex min-h-11 items-center justify-center px-6 py-3 text-xs tracking-heading uppercase transition-colors bg-ink text-white hover:opacity-80">
             + New Project
           </button>
         </div>
 
         <!-- Example project -->
-        <div class="mt-6 border-t border-slate-100 pt-4">
+        <div class="mt-6 border-t border-line pt-4">
           <div class="flex items-center justify-between">
             <div>
-              <p class="font-medium text-slate-800">
+              <p class="font-medium text-ink">
                 Johnson Residence
               </p>
-              <p class="text-sm text-slate-500">
+              <p class="text-sm text-muted">
                 Interior painting · Salt Lake City
               </p>
             </div>
 
-            <span class="rounded-full bg-amber-100 px-3 py-1 text-sm font-medium text-amber-700">
+            <span class="inline-block whitespace-nowrap border border-line-strong px-2 py-1 text-xs tracking-label uppercase text-ink">
                 Estimate Pending
               </span>
           </div>
@@ -205,26 +146,26 @@
 </div>
 <!-- Job Intake Modal -->
 <div id="intake-modal"
-     class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/50">
+     class="hidden fixed inset-0 z-50 overflow-y-auto bg-ink/40">
 
   <div class="flex min-h-screen items-start justify-center p-6">
 
     <!-- Modal content -->
-    <div class="w-full max-w-4xl rounded-xl bg-white shadow-xl">
+    <div class="w-full max-w-4xl bg-white border border-ink">
 
       <!-- Modal header -->
-      <div class="flex items-center justify-between border-b border-slate-200 px-8 py-5">
+      <div class="flex items-center justify-between border-b border-line px-8 py-5">
 
         <div>
-          <p class="text-sm text-slate-500">Marinus Painting</p>
-          <h2 class="text-2xl font-bold text-slate-800">
+          <p class="text-sm text-muted">Marinus Painting</p>
+          <h2 class="text-2xl text-ink font-light tracking-tight tabular-nums">
             New Job Intake
           </h2>
         </div>
 
         <!-- Close button -->
         <button id="close-intake"
-                class="rounded-lg px-3 py-2 text-xl text-slate-500 hover:bg-slate-100">
+                class="focus-ring min-h-11 px-3 text-xl text-muted hover:text-ink">
           ×
         </button>
 
@@ -233,15 +174,15 @@
       <!-- Form content -->
       <div class="p-8">
 
-        <p class="mb-8 text-slate-500">
+        <p class="mb-8 text-muted">
           Capture the site, the rooms, and the finish.
         </p>
 
         <!-- CUSTOMER SECTION -->
         <section class="mb-10">
 
-          <div class="mb-6 border-t border-slate-400 pt-4">
-            <h3 class="text-sm font-bold uppercase tracking-widest text-slate-700">
+          <div class="mb-6 border-t border-ink pt-4">
+            <h3 class="text-sm font-bold uppercase tracking-heading text-ink">
               01 &nbsp; Customer
             </h3>
           </div>
@@ -249,33 +190,33 @@
           <div class="grid gap-6">
 
             <div>
-              <label class="text-xs font-medium uppercase tracking-wider text-slate-500">
+              <label class="text-xs uppercase tracking-label text-muted">
                 Customer Name
               </label>
 
               <input type="text"
-                     class="mt-2 w-full border-b border-slate-300 py-2 outline-none focus:border-emerald-700"
+                     class="mt-2 w-full border-b py-2 focus-ring focus:border-ink border-line-strong bg-transparent"
                      placeholder="Enter customer name">
             </div>
 
             <div class="grid gap-6 md:grid-cols-2">
 
               <div>
-                <label class="text-xs font-medium uppercase tracking-wider text-slate-500">
+                <label class="text-xs uppercase tracking-label text-muted">
                   Phone
                 </label>
 
                 <input type="tel"
-                       class="mt-2 w-full border-b border-slate-300 py-2 outline-none focus:border-emerald-700">
+                       class="mt-2 w-full border-b py-2 focus-ring focus:border-ink border-line-strong bg-transparent">
               </div>
 
               <div>
-                <label class="text-xs font-medium uppercase tracking-wider text-slate-500">
+                <label class="text-xs uppercase tracking-label text-muted">
                   Email
                 </label>
 
                 <input type="email"
-                       class="mt-2 w-full border-b border-slate-300 py-2 outline-none focus:border-emerald-700">
+                       class="mt-2 w-full border-b py-2 focus-ring focus:border-ink border-line-strong bg-transparent">
               </div>
 
             </div>
@@ -288,8 +229,8 @@
         <!-- JOB SITE SECTION -->
         <section class="mb-10">
 
-          <div class="mb-6 border-t border-slate-400 pt-4">
-            <h3 class="text-sm font-bold uppercase tracking-widest text-slate-700">
+          <div class="mb-6 border-t border-ink pt-4">
+            <h3 class="text-sm font-bold uppercase tracking-heading text-ink">
               02 &nbsp; Job Site
             </h3>
           </div>
@@ -297,31 +238,31 @@
           <div class="grid gap-6">
 
             <div>
-              <label class="text-xs font-medium uppercase tracking-wider text-slate-500">
+              <label class="text-xs uppercase tracking-label text-muted">
                 Job Title
               </label>
 
               <input type="text"
-                     class="mt-2 w-full border-b border-slate-300 py-2 outline-none focus:border-emerald-700">
+                     class="mt-2 w-full border-b py-2 focus-ring focus:border-ink border-line-strong bg-transparent">
             </div>
 
             <div>
-              <label class="text-xs font-medium uppercase tracking-wider text-slate-500">
+              <label class="text-xs uppercase tracking-label text-muted">
                 Site Address
               </label>
 
               <input type="text"
-                     class="mt-2 w-full border-b border-slate-300 py-2 outline-none focus:border-emerald-700">
+                     class="mt-2 w-full border-b py-2 focus-ring focus:border-ink border-line-strong bg-transparent">
             </div>
 
             <div class="grid gap-6 md:grid-cols-2">
 
               <div>
-                <label class="text-xs font-medium uppercase tracking-wider text-slate-500">
+                <label class="text-xs uppercase tracking-label text-muted">
                   Type
                 </label>
 
-                <select class="mt-2 w-full border-b border-slate-300 bg-white py-2 outline-none">
+                <select class="mt-2 w-full border-b py-2 focus-ring border-line-strong bg-transparent focus:border-ink">
                   <option>Interior</option>
                   <option>Exterior</option>
                   <option>Both</option>
@@ -329,12 +270,12 @@
               </div>
 
               <div>
-                <label class="text-xs font-medium uppercase tracking-wider text-slate-500">
+                <label class="text-xs uppercase tracking-label text-muted">
                   Estimate Due Date
                 </label>
 
                 <input type="date"
-                       class="mt-2 w-full border-b border-slate-300 py-2 outline-none">
+                       class="mt-2 w-full border-b py-2 focus-ring border-line-strong bg-transparent focus:border-ink">
               </div>
 
             </div>
@@ -342,21 +283,21 @@
             <div class="grid gap-6 md:grid-cols-2">
 
               <div>
-                <label class="text-xs font-medium uppercase tracking-wider text-slate-500">
+                <label class="text-xs uppercase tracking-label text-muted">
                   Requested Start Date
                 </label>
 
                 <input type="date"
-                       class="mt-2 w-full border-b border-slate-300 py-2 outline-none">
+                       class="mt-2 w-full border-b py-2 focus-ring border-line-strong bg-transparent focus:border-ink">
               </div>
 
               <div>
-                <label class="text-xs font-medium uppercase tracking-wider text-slate-500">
+                <label class="text-xs uppercase tracking-label text-muted">
                   Requested End Date
                 </label>
 
                 <input type="date"
-                       class="mt-2 w-full border-b border-slate-300 py-2 outline-none">
+                       class="mt-2 w-full border-b py-2 focus-ring border-line-strong bg-transparent focus:border-ink">
               </div>
 
             </div>
@@ -367,14 +308,14 @@
 
 
         <!-- ACTION BUTTONS -->
-        <div class="flex justify-end gap-4 border-t border-slate-200 pt-6">
+        <div class="flex justify-end gap-4 border-t border-line pt-6">
 
           <button id="cancel-intake"
-                  class="rounded-lg border border-slate-300 px-5 py-2 font-medium text-slate-700 hover:bg-slate-100">
+                  class="focus-ring inline-flex min-h-11 items-center justify-center px-6 py-3 text-xs tracking-heading uppercase transition-colors border border-ink bg-white text-ink hover:bg-ink hover:text-white">
             Cancel
           </button>
 
-          <button class="rounded-lg bg-emerald-700 px-5 py-2 font-medium text-white hover:bg-emerald-800">
+          <button class="focus-ring inline-flex min-h-11 items-center justify-center px-6 py-3 text-xs tracking-heading uppercase transition-colors bg-ink text-white hover:opacity-80">
             Save Intake
           </button>
 
