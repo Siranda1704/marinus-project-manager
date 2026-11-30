@@ -19,7 +19,8 @@
     "workOrders": "Órdenes de trabajo",
     "myJobs": "Mis trabajos",
     "switchLanguage": "English",
-    "signOut": "Cerrar sesión ({{name}})"
+    "signOut": "Cerrar sesión ({{name}})",
+    "dashboard": "Panel"
   },
   "login": {
     "title": "Iniciar sesión",
@@ -27,7 +28,9 @@
     "email": "Correo electrónico",
     "password": "Contraseña",
     "signIn": "Iniciar sesión",
-    "signingIn": "Iniciando sesión…"
+    "signingIn": "Iniciando sesión…",
+    "eyebrow": "Marinus Painting · Gestión de proyectos",
+    "photoAlt": "Una casa blanca pintada por Marinus, con montañas detrás"
   },
   "notFound": {
     "title": "No encontrado",
@@ -311,5 +314,27 @@
     "title": "Su trabajo",
     "scheduleNote": "Marinus le llamará o enviará un mensaje sobre cualquier cambio; esta página siempre muestra el plan más reciente.",
     "crewSoon": "Su equipo aparecerá aquí cuando se asigne."
+  },
+  "dashboard": {
+    "title": "Panel",
+    "eyebrow": "Resumen",
+    "heading": "Panel",
+    "atAGlance": "De un vistazo",
+    "active": "Proyectos activos",
+    "activeNote": "Borradores, estimados y propuestas abiertos",
+    "waiting": "Esperando estimado",
+    "waitingNote": "Listos para el estimador",
+    "overdue_one": "{{count}} estimado está atrasado",
+    "overdue_other": "{{count}} estimados están atrasados",
+    "proposals": "Propuestas enviadas",
+    "proposalsNote": "Esperando la firma del cliente",
+    "openJobs": "Órdenes de trabajo abiertas",
+    "openJobsNote": "Trabajos firmados sin terminar",
+    "projectsByStatus": "Proyectos por estado",
+    "workOrdersByStatus": "Órdenes de trabajo por estado",
+    "upcoming": "Próximos trabajos",
+    "noUpcoming": "Todavía no hay trabajos programados.",
+    "recent": "Proyectos más nuevos",
+    "viewAll": "Ver todos"
   }
 }

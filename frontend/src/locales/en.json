@@ -19,7 +19,8 @@
     "workOrders": "Work orders",
     "myJobs": "My jobs",
     "switchLanguage": "Español",
-    "signOut": "Sign out ({{name}})"
+    "signOut": "Sign out ({{name}})",
+    "dashboard": "Dashboard"
   },
   "login": {
     "title": "Sign in",
@@ -27,7 +28,9 @@
     "email": "Email",
     "password": "Password",
     "signIn": "Sign in",
-    "signingIn": "Signing in…"
+    "signingIn": "Signing in…",
+    "eyebrow": "Marinus Painting · Project manager",
+    "photoAlt": "A white farmhouse painted by Marinus, with mountains behind it"
   },
   "notFound": {
     "title": "Not found",
@@ -311,5 +314,27 @@
     "title": "Your job",
     "scheduleNote": "Marinus will call or text you about any change; this page always shows the latest plan.",
     "crewSoon": "Your crew will appear here once it is assigned."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "eyebrow": "Overview",
+    "heading": "Dashboard",
+    "atAGlance": "At a glance",
+    "active": "Active projects",
+    "activeNote": "Drafts, estimates and proposals still open",
+    "waiting": "Waiting for estimate",
+    "waitingNote": "Ready for the estimator",
+    "overdue_one": "{{count}} estimate is overdue",
+    "overdue_other": "{{count}} estimates are overdue",
+    "proposals": "Proposals sent",
+    "proposalsNote": "Waiting for the customer to sign",
+    "openJobs": "Open work orders",
+    "openJobsNote": "Signed jobs not completed yet",
+    "projectsByStatus": "Projects by status",
+    "workOrdersByStatus": "Work orders by status",
+    "upcoming": "Next jobs starting",
+    "noUpcoming": "No jobs scheduled to start yet.",
+    "recent": "Newest projects",
+    "viewAll": "View all"
   }
 }

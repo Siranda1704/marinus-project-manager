@@ -99,6 +99,7 @@ Screens and their routes:
 | Route | Screen | Who |
 |---|---|---|
 | `/login` | Sign in | everyone |
+| `/dashboard` | Dashboard: headline numbers, projects and work orders by status, next jobs | owner, estimator |
 | `/projects`, `/projects/new`, `/projects/:id` | Project list, intake form | owner, estimator |
 | `/projects/:id/estimate` | Estimate and proposals | owner, estimator |
 | `/work-orders`, `/work-orders/:id` | Work orders | signed-in users (crew see only their jobs) |

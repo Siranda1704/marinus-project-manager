@@ -4,6 +4,7 @@ import { Navigate, Route, Routes } from 'react-router'
 import RequireRole from './components/RequireRole.jsx'
 import { homePath, OFFICE_ROLES, useCurrentUser } from './hooks/useCurrentUser.js'
 import CustomerWorkOrderPage from './pages/CustomerWorkOrderPage.jsx'
+import DashboardPage from './pages/DashboardPage.jsx'
 import EstimatePage from './pages/EstimatePage.jsx'
 import IntakePage from './pages/IntakePage.jsx'
 import LoginPage from './pages/LoginPage.jsx'
@@ -33,6 +34,7 @@ export default function App() {
       <Route path="/login" element={<LoginPage />} />
 
       {/* Office staff (owner, estimator) */}
+      <Route path="/dashboard" element={office(<DashboardPage />)} />
       <Route path="/projects" element={office(<ProjectsPage />)} />
       <Route path="/projects/new" element={office(<IntakePage />)} />
       <Route path="/projects/:projectId" element={office(<IntakePage />)} />

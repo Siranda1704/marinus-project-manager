@@ -14,7 +14,7 @@ export function isOffice(user) {
 
 // Where each role lands after signing in.
 export function homePath(user) {
-  return isOffice(user) ? '/projects' : '/work-orders'
+  return isOffice(user) ? '/dashboard' : '/work-orders'
 }
 
 export function useCurrentUser() {
